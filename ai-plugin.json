@@ -11,10 +11,10 @@
       "type": "RemoteMCPServer",
       "auth": {
         "type": "OAuthPluginVault",
-        "reference_id": "NTk4ZWI2OGUtMTM2ZC00MzQxLTk5N2ItY2Y4ZTY5Zjk0Y2Q4IyMwYjA4M2NmMi04OTQ3LTRmZWQtYWEwNS01MzZhYmQyNjg5ZmQ="
+        "reference_id": "<Registeration ID>"
       },
       "spec": {
-        "url": "https://mcp-server.salmonsmoke-a3955b92.centralus.azurecontainerapps.io/mcp"
+        "url": "https://mcp-server.xxxxxxxxxx.centralus.azurecontainerapps.io/mcp"
       },
       "run_for_functions": ["*"]
     }
