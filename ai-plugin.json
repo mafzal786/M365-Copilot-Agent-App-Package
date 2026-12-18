@@ -1,0 +1,22 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/copilot/plugin/v2.4/schema.json",
+  "schema_version": "v2.4",
+  "name_for_human": "MCP Stock & Weather",
+  "namespace": "mcpservers",
+  "description_for_human": "Stock prices and US weather forecasts and alerts.",
+  "description_for_model": "Use the MCP tools to get stock prices for publicly traded US companies, active US weather alerts by state, and US weather forecasts by latitude and longitude. Report tool errors or unavailable data without inventing results.",
+  "functions": [],
+  "runtimes": [
+    {
+      "type": "RemoteMCPServer",
+      "auth": {
+        "type": "OAuthPluginVault",
+        "reference_id": "NTk4ZWI2OGUtMTM2ZC00MzQxLTk5N2ItY2Y4ZTY5Zjk0Y2Q4IyMwYjA4M2NmMi04OTQ3LTRmZWQtYWEwNS01MzZhYmQyNjg5ZmQ="
+      },
+      "spec": {
+        "url": "https://mcp-server.salmonsmoke-a3955b92.centralus.azurecontainerapps.io/mcp"
+      },
+      "run_for_functions": ["*"]
+    }
+  ]
+}
